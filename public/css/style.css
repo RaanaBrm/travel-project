@@ -1,0 +1,64 @@
+html,
+body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: sans-serif;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+}
+
+header {
+  background-image: url("/images/Travel.jpeg");
+  background-size: cover;
+  background-position: center;
+  padding: 40px 30px;
+  color: white;
+  background-blend-mode: overlay;
+  background-color: rgba(0, 0, 0, 0.4);
+}
+
+nav {
+  margin-top: 20px;
+}
+
+nav a {
+  color: #ffffff !important;
+  margin-right: 25px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 18px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.9);
+}
+
+nav a:hover {
+  color: #ffcc00 !important;
+}
+
+main {
+  padding: 40px 20px;
+  flex: 1;
+  background-color: #ffffff;
+}
+
+footer {
+  background: #333;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  width: 100%;
+}
+
+@media (max-width: 600px) {
+  header {
+    text-align: center;
+  }
+  nav a {
+    display: block;
+    margin: 10px 0;
+  }
+}

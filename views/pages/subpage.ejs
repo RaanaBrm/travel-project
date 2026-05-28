@@ -1,0 +1,41 @@
+<%- include('../partials/header') %>
+
+<main style="padding: 20px">
+  <h1><%= heading %></h1>
+  <p><%= text %></p>
+
+  <div
+    style="
+      margin-top: 30px;
+      background: #eee;
+      padding: 15px;
+      border-radius: 5px;
+    "
+  >
+    <h3>Discover More:</h3>
+
+    <% if (title === 'Destinations' || title === 'Europe' || title === 'Asia') {
+    %>
+    <a
+      href="/destinations/europe"
+      style="margin-right: 20px; color: #333; font-weight: bold"
+      >Go to Europe Page</a
+    >
+    <a href="/destinations/asia" style="color: #333; font-weight: bold"
+      >Go to Asia Page</a
+    >
+    <% } %> <% if (title === 'Activities' || title === 'Hiking' || title ===
+    'Diving') { %>
+    <a
+      href="/activities/hiking"
+      style="margin-right: 20px; color: #333; font-weight: bold"
+      >Go to Hiking Page</a
+    >
+    <a href="/activities/diving" style="color: #333; font-weight: bold"
+      >Go to Diving Page</a
+    >
+    <% } %>
+  </div>
+</main>
+
+<%- include('../partials/footer') %>
